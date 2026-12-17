@@ -77,7 +77,7 @@ do-build:
 		${SETENV} ${MAKE_ENV} pnpm run tsc
 
 do-install:
-	${INSTALL_LIB} ${WRKSRC}/target/release/libsignal_node.so \
+	${INSTALL_LIB} ${WRKSRC}/target/x86_64-unknown-freebsd/release/libsignal_node.so \
 		${STAGEDIR}${PREFIX}/lib/
 
 create-caches-tarball:
