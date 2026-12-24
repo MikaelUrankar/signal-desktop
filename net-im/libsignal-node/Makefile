@@ -1,10 +1,10 @@
 PORTNAME=	libsignal
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.108.8
+DISTVERSION=	0.109.3
 CATEGORIES=	net-im
 MASTER_SITES=	LOCAL/mikael/signal-desktop/:npm
 PKGNAMESUFFIX=	-node
-DISTFILES=	libsignal-node-${DISTVERSION}-npm-cache.tar.gz:npm
+DISTFILES=	${PORTNAME}${PKGNAMESUFFIX}-${DISTVERSION}-npm-cache.tar.gz:npm
 
 MAINTAINER=	mikael@FreeBSD.org
 COMMENT=	Platform-agnostic APIs used by the official Signal clients and servers
@@ -85,6 +85,6 @@ create-caches-tarball:
 	${RM} -r ${WRKDIR}/.npm/_logs ${WRKDIR}/.npm/_update-notifier-last-checked
 
 	cd ${WRKDIR} && \
-		${TAR} czf libsignal-node-${DISTVERSION}-npm-cache.tar.gz .npm pnpm .cache
+		${TAR} czf ${PORTNAME}${PKGNAMESUFFIX}-${DISTVERSION}-npm-cache.tar.gz .npm pnpm .cache
 
 .include <bsd.port.mk>

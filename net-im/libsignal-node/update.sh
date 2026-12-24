@@ -1,6 +1,6 @@
 #!/bin/sh
 
-vers=0.108.8
+vers=0.109.3
 
 echo "CARGO_CRATES=" | portedit merge -i Makefile.crates
 echo DISTVERSION=${vers} | portedit merge -i Makefile.online
