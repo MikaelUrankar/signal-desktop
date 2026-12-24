@@ -8,7 +8,7 @@
 # rsync /usr/ports/distfiles/node-sqlcipher-*cache.tar.gz freefall:public_distfiles/signal-desktop/
 
 PORTNAME=	node-sqlcipher
-DISTVERSION=	4.1.0
+DISTVERSION=	4.2.0
 CATEGORIES=	security
 MASTER_SITES=	https://github.com/signalapp/node-sqlcipher/archive/refs/tags/v${DISTVERSION}/:sqlcipher
 DISTFILES=	node-sqlcipher-${DISTVERSION}.tar.gz:sqlcipher
@@ -48,6 +48,6 @@ create-caches-tarball:
 	${RM} -r ${WRKDIR}/.npm/_logs ${WRKDIR}/.npm/_update-notifier-last-checked
 
 	cd ${WRKDIR} && \
-		${TAR} czf node-sqlcipher-${DISTVERSION}-npm-cache.tar.gz .npm
+		${TAR} czf ${PORTNAME}-${DISTVERSION}-npm-cache.tar.gz .npm
 
 .include <bsd.port.mk>

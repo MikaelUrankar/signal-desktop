@@ -1,10 +1,10 @@
 PORTNAME=	node-sqlcipher
-DISTVERSION=	4.1.0
+DISTVERSION=	4.2.0
 CATEGORIES=	security
 MASTER_SITES=	https://github.com/signalapp/node-sqlcipher/archive/refs/tags/v${DISTVERSION}/:sqlcipher \
 		LOCAL/mikael/signal-desktop/:npm
-DISTFILES=	node-sqlcipher-${DISTVERSION}.tar.gz:sqlcipher \
-		node-sqlcipher-${DISTVERSION}-npm-cache.tar.gz:npm
+DISTFILES=	${PORTNAME}-${DISTVERSION}.tar.gz:sqlcipher \
+		${PORTNAME}-${DISTVERSION}-npm-cache.tar.gz:npm
 
 MAINTAINER=	mikael@FreeBSD.org
 COMMENT=	Fast N-API-based Node.js addon wrapping sqlcipher and FTS5 segmenting APIs
@@ -42,6 +42,6 @@ create-caches-tarball:
 	${RM} -r ${WRKDIR}/.npm/_logs ${WRKDIR}/.npm/_update-notifier-last-checked
 
 	cd ${WRKDIR} && \
-		${TAR} czf node-sqlcipher-${DISTVERSION}-npm-cache.tar.gz .npm
+		${TAR} czf ${PORTNAME}-${DISTVERSION}-npm-cache.tar.gz .npm
 
 .include <bsd.port.mk>
