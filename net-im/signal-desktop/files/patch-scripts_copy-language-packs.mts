@@ -1,5 +1,5 @@
---- scripts/copy-language-packs.mjs.orig	2026-04-30 14:51:33 UTC
-+++ scripts/copy-language-packs.mjs
+--- scripts/copy-language-packs.mts.orig	2026-04-30 14:51:33 UTC
++++ scripts/copy-language-packs.mts
 @@ -34,6 +34,7 @@ export async function afterPack({ appOutDir, packager,
        'Resources'
      );

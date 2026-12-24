@@ -1,5 +1,5 @@
---- scripts/generate-preload-cache.mjs.orig	2026-04-30 14:53:56 UTC
-+++ scripts/generate-preload-cache.mjs
+--- scripts/generate-preload-cache.mts.orig	2026-04-30 14:53:56 UTC
++++ scripts/generate-preload-cache.mts
 @@ -20,7 +20,7 @@ const argv = [`--js-flags=${V8_ARGS.join(' ')}`];
  const storagePath = await mkdtemp(join(tmpdir(), 'signal-preload-cache-'));
  

@@ -32,8 +32,8 @@ know if it works on linux
 Just remove the assert as the emoji file is correct
 
 
---- scripts/generate-emoji-data.mjs.orig	2026-05-13 15:03:09 UTC
-+++ scripts/generate-emoji-data.mjs
+--- packages/emoji/scripts/generateEmojiData.mts.orig	2026-05-13 15:03:09 UTC
++++ packages/emoji/scripts/generateEmojiData.mts
 @@ -207,7 +207,7 @@ for (const emojiSrc of SRC_EMOJIS_SORTED) {
    }
  
